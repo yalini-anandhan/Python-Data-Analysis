@@ -1,0 +1,14 @@
+STUDENT PERFORMANCE ANALYSIS REPORT
+========================================
+
+Total Students: 15
+Overall Average: 79.78
+Highest Average: 96.0
+Lowest Average: 53.33
+Top Student: Keerthi
+Pass Percentage: 100.0%
+
+SUBJECT-WISE AVERAGE
+Maths: 77.6
+Science: 80.27
+English: 81.47
